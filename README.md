@@ -45,11 +45,13 @@ Key Takeaways: Yearly profit fluctuates considerably between 1970 and 2025 rathe
 ## Q3: DAX Calculations
 
 a) Calculated Table — EastRegionOrders
+
 EastRegionOrders =
 FILTER(
     'SalesData_1000Rows_WithIssues_copy',
     'SalesData_1000Rows_WithIssues_copy'[Region] = "East"
 )
+
 b) Calculated Column — ProfitCostDifference
 
 ProfitCostDifference =
