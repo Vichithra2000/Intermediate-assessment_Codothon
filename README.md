@@ -60,6 +60,7 @@ ProfitCostDifference =
 c) Calculated Measure — TotalProfit
 
 TotalProfit = SUM('SalesData_1000Rows_WithIssues_copy'[Profit])
+
 Visual Title (Card): Total Profit Earned
 ₹5,135,725 (displays as ~5.14M on the card visual across the 998 cleaned rows).
 
