@@ -5,7 +5,7 @@ Core Cleaned Record Count: 998 clean rows
 ## Overview
 
 This repository contains the Power BI solution for the Module End Evaluation covering data preparation in Power Query, interactive visualizations and trend insights, and DAX calculations.
-Q1: Data Cleaning and Loading 
+## Q1: Data Cleaning and Loading 
 a) Import: Loaded SalesData_1000Rows_WithIssues_copy.csv into Power BI Desktop via Power Query Editor.
 
 b) Cleaning Steps:
@@ -18,7 +18,7 @@ iii) Date standardization: Standardized OrderDate into a consistent date format 
 
 c) Load: Applied changes (Close & Apply) to load the cleaned 998-row dataset into the Power BI data model.
 
-Q2: Visualizations and Insights
+## Q2: Visualizations and Insights
 a) Order Distribution Across Regions (Pie Chart)
 
 Visual Title: Order Distribution Across Regions
@@ -42,7 +42,7 @@ Fields: X-axis: OrderDate (Year) | Y-axis: Profit / TotalProfit
 
 Key Takeaways: Yearly profit fluctuates considerably between 1970 and 2025 rather than following a single steady trend, with notable peaks in 1986 (₹142,123), 1990 (₹140,165), and 2015 (₹136,253), and low points in 1976 (₹49,010), 1979 (₹48,220), and partial-year 2025 (₹29,807).
 
-Q3: DAX Calculations
+## Q3: DAX Calculations
 
 a) Calculated Table — EastRegionOrders
 EastRegionOrders =
@@ -61,7 +61,7 @@ TotalProfit = SUM('SalesData_1000Rows_WithIssues_copy'[Profit])
 Visual Title (Card): Total Profit Earned
 ₹5,135,725 (displays as ~5.14M on the card visual across the 998 cleaned rows).
 
-Summary of Findings
+## Summary of Findings
 
 After removing 18 exact duplicates and filtering 4 rows with missing OrderDate or Profit in Power Query, the model contains 998 clean orders generating ₹5,135,725 (~5.14M) in total profit. Regional demand remains balanced with East in the lead, product orders are topped by Monitor and Laptop, and multi-year profits over 1970–2025 show recurring swings rather than a uniform trend.
 
